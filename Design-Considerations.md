@@ -39,3 +39,5 @@ class Account(Document):
 	name = Embed(Name)
 	email = String()
 ```
+
+You can then easily `Account.from_mongo(Account.EXAMPLE)` to "unpack" the example record.
