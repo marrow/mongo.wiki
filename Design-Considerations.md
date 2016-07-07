@@ -40,4 +40,4 @@ class Account(Document):
 	email = String()
 ```
 
-You can then easily `Account.from_mongo(Account.EXAMPLE)` to "unpack" the example record.
+You can then easily `Account.from_mongo(Account.EXAMPLE)` (or even `Account(**Account.EXAMPLE)`) to "unpack" the example record.
